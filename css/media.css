@@ -1,0 +1,24 @@
+@media screen and (max-width:550px) {
+     .header__nav {
+    flex-direction: column;
+    gap: 30px;
+  }
+    .header__nav-list {
+    gap: 30px;
+  }
+}
+
+@media  sceen and (max-width:500px) {
+    .footer__nav{
+        gap: 40px;
+        flex-direction: column;
+    }
+    .banner__title{
+        font-size: 10px;
+    }
+
+.perfume__wrap {
+        
+        flex-direction: column;
+    }
+}
